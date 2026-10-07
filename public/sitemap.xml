@@ -4,14 +4,29 @@
   
     
       <url>
-            <loc>http://localhost:1313/posts/remembering-rick-zaplitny/</loc>
-            <lastmod>2026-07-21T00:00:00+00:00</lastmod>
+            <loc>http://localhost:1313/posts/50-and-60-year-achievements/</loc>
+            <lastmod>2026-10-06T00:00:00+00:00</lastmod>
           </url>
+    
+  
+    
+  
+    
+  
+    
+  
     
   
     
       <url>
             <loc>http://localhost:1313/</loc>
+            <lastmod>2026-10-06T00:00:00+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/posts/remembering-rick-zaplitny/</loc>
             <lastmod>2026-07-21T00:00:00+00:00</lastmod>
           </url>
     
@@ -54,14 +69,6 @@
     
   
     
-  
-    
-  
-    
-  
-    
-  
-    
       <url>
             <loc>http://localhost:1313/posts/</loc>
             <lastmod>2025-10-01T20:55:37+01:00</lastmod>
@@ -86,13 +93,6 @@
       <url>
             <loc>http://localhost:1313/posts/2025-vermillion-officers/</loc>
             <lastmod>2025-05-31T00:00:00+00:00</lastmod>
-          </url>
-    
-  
-    
-      <url>
-            <loc>http://localhost:1313/posts/2025-remembering-rick-zaplitny/</loc>
-            <lastmod>2025-03-05T00:00:00+00:00</lastmod>
           </url>
     
   
