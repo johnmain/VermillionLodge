@@ -15,7 +15,7 @@ Its roots go back centuries and its members are diverse: high profile leaders, p
 
 ## Ancient…and modern.
 
-We’re united by three ancient and fundamental principles—brotherly love, charity and truth—that are made relevant to the 21st century through the personal development, good works and social connections available to our members in the 550+ lodges across Ontario.
+We’re united by three ancient and fundamental principles—brotherly love, charity and truth—that remain as relevant today as they were centuries ago. Through the personal development, good works and social connections available to our members in lodges across Manitoba, these timeless values find new expression in modern life.
 
 ## Great benefits…for you and the world.
 
@@ -27,4 +27,4 @@ We strengthen and improve our character by learning and practicing basic virtues
 
 It's easy to learn about Masons—starting with the pages of this website. Need more details? Looking for a Mason in your community to share his personal perspective?
 
-<a href="/contact_us">Contact Us</a>
+<a href="/contact/">Contact Us</a>

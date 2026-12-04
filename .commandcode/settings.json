@@ -3,7 +3,8 @@
     "allow": [
       "Shell(mkdir:*)",
       "Shell(cp:*)",
-      "Shell(git:*)"
+      "Shell(git:*)",
+      "Shell(ls /home/jmain/Develop/VermillionLodge/home/jmain /home/jmain/Develop/VermillionLodge/isableFastRender 2>&1; git -C /home/jmain/Develop/VermillionLodge check-ignore public resources isableFastRender home 2>&1; cat /home/jmain/Develop/VermillionLodge/.gitignore)"
     ],
     "deny": [],
     "defaultMode": "default"
