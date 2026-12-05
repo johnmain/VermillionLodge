@@ -12,14 +12,21 @@
 			<copyright>John Main Designs ©</copyright>
 		
 		
-			<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://vermillionlodge68.org/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Events</title>
 				<link>https://vermillionlodge68.org/tags/events/</link>
-				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://vermillionlodge68.org/tags/events/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Grand Lodge</title>
+				<link>https://vermillionlodge68.org/tags/grand-lodge/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://vermillionlodge68.org/tags/grand-lodge/</guid>
 				<description></description>
 			</item>
 			<item>
