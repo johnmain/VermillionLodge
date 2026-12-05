@@ -12,9 +12,16 @@
 			<copyright>John Main Designs ©</copyright>
 		
 		
-			<lastBuildDate>Tue, 06 Oct 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/events/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026 Annual Ladies Table Lodge</title>
+				<link>http://localhost:1313/posts/2026-ladies-table-lodge/</link>
+				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/2026-ladies-table-lodge/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>50 and 60 Year Achievements</title>
 				<link>http://localhost:1313/posts/50-and-60-year-achievements/</link>
