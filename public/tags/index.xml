@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Vermillion Lodge #68</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://vermillionlodge68.org/tags/</link>
 		<description>Recent content in Tags on Vermillion Lodge #68</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -12,35 +12,35 @@
 			<copyright>John Main Designs ©</copyright>
 		
 		
-			<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 24 Oct 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://vermillionlodge68.org/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Events</title>
-				<link>http://localhost:1313/tags/events/</link>
-				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/events/</guid>
+				<link>https://vermillionlodge68.org/tags/events/</link>
+				<pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://vermillionlodge68.org/tags/events/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Fellowship</title>
-				<link>http://localhost:1313/tags/fellowship/</link>
-				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/fellowship/</guid>
+				<link>https://vermillionlodge68.org/tags/fellowship/</link>
+				<pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://vermillionlodge68.org/tags/fellowship/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Dauphin MB</title>
-				<link>http://localhost:1313/tags/dauphin-mb/</link>
+				<link>https://vermillionlodge68.org/tags/dauphin-mb/</link>
 				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/dauphin-mb/</guid>
+				<guid>https://vermillionlodge68.org/tags/dauphin-mb/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Holiday</title>
-				<link>http://localhost:1313/tags/holiday/</link>
+				<link>https://vermillionlodge68.org/tags/holiday/</link>
 				<pubDate>Sat, 29 Nov 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/holiday/</guid>
+				<guid>https://vermillionlodge68.org/tags/holiday/</guid>
 				<description></description>
 			</item>
 	</channel>
